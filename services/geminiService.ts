@@ -1,9 +1,10 @@
 
 import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
-
 export const getPitWallResponse = async (message: string) => {
+  // Always initialize right before use or ensure it uses process.env.API_KEY correctly
+  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
+  
   try {
     const response = await ai.models.generateContent({
       model: "gemini-3-flash-preview",
