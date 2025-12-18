@@ -1,0 +1,7 @@
+{
+  "name": "NitroRally Pro - Ultimate Race Events",
+  "description": "An aggressive, high-octane web platform for car rally organizers featuring event management, registration, and an AI Pit Wall Assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
